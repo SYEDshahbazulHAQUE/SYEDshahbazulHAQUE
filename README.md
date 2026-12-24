@@ -1,4 +1,4 @@
-# shahbazul haque
+# Shahbazul Haque
 
 **BTech CSE @ Arya College of Engineering, Jaipur | AI/ML, NLP & AI Agents | Python learner**
 
@@ -6,7 +6,7 @@ Jaipur, Rajasthan, India
 
 ## About me
 
-I am shahbazul haque, a 3rd-year BTech Computer Science Engineering (CSE) student at Arya College of Engineering, Jaipur, graduating in 2028.
+I am Shahbazul Haque, a 3rd-year BTech Computer Science Engineering (CSE) student at Arya College of Engineering, Jaipur, graduating in 2028.
 
 My interests are artificial intelligence and machine learning (AI/ML), natural language processing (NLP), and AI agents. I am currently learning Python and data structures and algorithms (DSA).
 
@@ -26,5 +26,5 @@ These are AI-assisted learning projects:
 
 ## Connect
 
-- LinkedIn: [shahbazul haque](https://www.linkedin.com/in/shahbazul-haque-130123331)
+- LinkedIn: [Shahbazul Haque](https://www.linkedin.com/in/shahbazul-haque-130123331)
 - GitHub: [@SYEDshahbazulHAQUE](https://github.com/SYEDshahbazulHAQUE)
