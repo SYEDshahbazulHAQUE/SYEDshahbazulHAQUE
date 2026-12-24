@@ -1,64 +1,30 @@
-# Shahbazul Haque
+# shahbazul haque
 
-**BTech CSE (2024–2028) · AI Agents & Automation · Open to AI & Software Internships**
+**BTech CSE @ Arya College of Engineering, Jaipur | AI/ML, NLP & AI Agents | Python learner**
 
-📍 Jaipur, Rajasthan, India — 3rd-year BTech Computer Science Engineering student at Arya College of Engineering
+Jaipur, Rajasthan, India
 
----
+## About me
 
-## About Me
+I am shahbazul haque, a 3rd-year BTech Computer Science Engineering (CSE) student at Arya College of Engineering, Jaipur, graduating in 2028.
 
-I'm a third-year BTech Computer Science Engineering student at Arya College of Engineering, Jaipur. My direction is **AI automation** — building AI agents and workflow automation systems — together with **trustworthy AI**: how intelligent systems can be made fair, reliable and human-centred. I'm building my foundations step by step — programming, data and machine learning — and documenting the journey here.
+My interests are artificial intelligence and machine learning (AI/ML), natural language processing (NLP), and AI agents. I am currently learning Python and data structures and algorithms (DSA).
 
-## Skills
+## Training and memberships
 
-### Current skills
+- Completed UiPath Agentic Automation Developer Associate training (training completed; not certified)
+- IBM SkillsBuild AI Fundamentals
+- NVIDIA Developer Program member
 
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+## Projects
 
-- **C** — programming fundamentals
-- **HTML & CSS** — web page structure and styling
-- **JavaScript** — basics
-- **Git & GitHub** — version control
+These are AI-assisted learning projects:
 
-### Currently learning
-
-![Python](https://img.shields.io/badge/Python-Learning-3776AB?logo=python&logoColor=white)
-
-- **Python** — a structured learning programme starting **15 December 2026**, with a public day-by-day learning log planned from that date.
-
-### My learning roadmap
-
-Data Structures & Algorithms → SQL & databases → backend development & REST APIs → Machine Learning → Generative AI, RAG systems & AI agents → cloud deployment & Docker.
-
-*This roadmap is my study plan — it is not a list of current skills.*
-
-## Training & Courses Completed
-
-- **UiPath Agentic Automation Developer Associate training** — UiPath Academy (November 2025)
-- **Tata Cybersecurity Security Analyst** — Forage (virtual experience programme)
-- **C Training** — Spoken Tutorial, IIT Bombay
-- **HTML Essential Training** — LinkedIn Learning
-
-## Featured Project
-
-### [Inventory Management System](https://github.com/SYEDshahbazulHAQUE/inventory-management-system)
-
-An AI-assisted project currently at the **Week 1 planning & architecture stage**. I defined the requirements and the planned architecture, and directed the AI-assisted build of the starter structure. It is a scaffold kept public for learning — **not a finished application**.
-
-## What I'm Working Toward
-
-- A career as an **AI Automation Engineer** — designing AI agents and workflow systems that solve real operational problems.
-- Research exposure in **trustworthy AI** — fairness, reliability and human–AI interaction. I am currently applying to research internships in trustworthy AI.
-- Strong foundations first: Python, data structures and machine learning — learned properly, and in the open.
+- [NLP Sentiment Analysis Evaluation](https://github.com/SYEDshahbazulHAQUE/nlp-sentiment-analysis-evaluation) — Python NLP sentiment analysis evaluated with precision, recall, F1, and a confusion matrix.
+- [AI Email Classification Automation](https://github.com/SYEDshahbazulHAQUE/ai-email-classification-automation) — Python email classification with suggested automation actions in dry-run mode.
+- [Trustworthy AI Fairness Audit](https://github.com/SYEDshahbazulHAQUE/trustworthy-ai-fairness-audit) — Python fairness audit using demographic parity and equal opportunity metrics on synthetic data.
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahbazul-haque-130123331)
-
-Find me on [LinkedIn](https://www.linkedin.com/in/shahbazul-haque-130123331) — I'm open to AI and software internship opportunities.
+- LinkedIn: [shahbazul haque](https://www.linkedin.com/in/shahbazul-haque-130123331)
+- GitHub: [@SYEDshahbazulHAQUE](https://github.com/SYEDshahbazulHAQUE)
